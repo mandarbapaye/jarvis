@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jarvis</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="conversation" aria-label="Jarvis chat">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Family Assistant</p>
+            <h1>Jarvis</h1>
+          </div>
+          <div class="status-pill">Local</div>
+        </header>
+
+        <div id="messages" class="messages">
+          <div class="message jarvis">
+            <span>Jarvis</span>
+            <p>Ready. Try adding groceries, logging chores, saving an article, or writing a gratitude note.</p>
+          </div>
+        </div>
+
+        <form id="chat-form" class="composer">
+          <input
+            id="chat-input"
+            name="message"
+            type="text"
+            autocomplete="off"
+            placeholder="Message Jarvis"
+            aria-label="Message Jarvis"
+          />
+          <button type="submit">Send</button>
+        </form>
+      </section>
+
+      <aside class="dashboard" aria-label="Household dashboard">
+        <section>
+          <h2>Groceries</h2>
+          <ul id="grocery-list" class="item-list"></ul>
+        </section>
+        <section>
+          <h2>Events</h2>
+          <ul id="event-list" class="item-list"></ul>
+        </section>
+        <section>
+          <h2>Chores</h2>
+          <ul id="chore-list" class="item-list"></ul>
+        </section>
+        <section>
+          <h2>Gratitude</h2>
+          <ul id="gratitude-list" class="item-list"></ul>
+        </section>
+        <section>
+          <h2>Saved Reads</h2>
+          <ul id="article-list" class="item-list"></ul>
+        </section>
+      </aside>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
